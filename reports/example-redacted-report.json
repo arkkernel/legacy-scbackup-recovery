@@ -1,0 +1,14 @@
+{
+  "schema": "example-only",
+  "source": "[redacted]",
+  "success": true,
+  "outer_entries": [
+    {
+      "name": "[generic-entry]",
+      "recovered_size": 0,
+      "crc32": "00000000",
+      "sha256": "[redacted]"
+    }
+  ]
+}
+

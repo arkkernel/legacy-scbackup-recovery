@@ -1,0 +1,12 @@
+{
+  "name": "legacy-scbackup-recovery",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Authorized recovery research for legacy Secret Calculator backups",
+  "scripts": {
+    "syntax-check": "node --check tools/scbackup_official_probe.js && node --check tools/scbackup_official_extract.js && node --check tools/scbackup_stream_extract.js",
+    "check": "npm run syntax-check"
+  },
+  "license": "MIT"
+}
+
